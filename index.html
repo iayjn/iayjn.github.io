@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seni Budaya Kelas 7 - Bab 3</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-shadow { box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        .question-card { transition: all 0.3s ease; }
+        .question-card:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Login Screen -->
+    <div id="loginScreen" class="min-h-screen gradient-bg flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl card-shadow p-8 w-full max-w-md">
+            <div class="text-center mb-8">
+                <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-3xl">🎨</span>
+                </div>
+                <h1 class="text-2xl font-bold text-gray-800 mb-2">Seni Budaya Kelas 7</h1>
+                <p class="text-gray-600">Bab 3: Seni Rupa Tradisional Indonesia</p>
+            </div>
+            
+            <form id="loginForm" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Nama Lengkap Siswa</label>
+                    <input type="text" id="studentName" required 
+                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                           placeholder="Masukkan nama lengkap Anda">
+                </div>
+                
+                <button type="submit" 
+                        class="w-full bg-purple-600 hover:bg-purple-700 text-white font-medium py-3 px-4 rounded-lg transition duration-200">
+                    Mulai Belajar
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="mainContent" class="hidden">
+        <!-- Header -->
+        <header class="gradient-bg text-white py-6">
+            <div class="container mx-auto px-4">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h1 class="text-2xl font-bold">Seni Budaya Kelas 7</h1>
+                        <p class="text-purple-100">Bab 3: Seni Rupa Tradisional Indonesia</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-sm text-purple-100">Selamat datang,</p>
+                        <p id="welcomeName" class="font-semibold"></p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="bg-white shadow-sm border-b">
+            <div class="container mx-auto px-4">
+                <div class="flex space-x-8">
+                    <button onclick="showSection('materi')" class="nav-btn py-4 px-2 border-b-2 border-purple-500 text-purple-600 font-medium">
+                        📚 Materi
+                    </button>
+                    <button onclick="showSection('latihan')" class="nav-btn py-4 px-2 border-b-2 border-transparent text-gray-500 hover:text-purple-600">
+                        📝 Latihan Soal
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Materi Section -->
+        <div id="materiSection" class="container mx-auto px-4 py-8">
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-xl card-shadow p-8 mb-8">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">Seni Rupa Tradisional Indonesia</h2>
+                    
+                    <div class="prose max-w-none">
+                        <h3 class="text-xl font-semibold text-purple-600 mb-4">🎯 Tujuan Pembelajaran</h3>
+                        <ul class="list-disc list-inside mb-6 text-gray-700 space-y-2">
+                            <li>Memahami pengertian seni rupa tradisional Indonesia</li>
+                            <li>Mengenal berbagai jenis seni rupa tradisional</li>
+                            <li>Mengidentifikasi ciri-ciri seni rupa tradisional</li>
+                            <li>Menghargai warisan budaya bangsa</li>
+                        </ul>
+
+                        <h3 class="text-xl font-semibold text-purple-600 mb-4">📖 Pengertian Seni Rupa Tradisional</h3>
+                        <p class="text-gray-700 mb-6 leading-relaxed">
+                            Seni rupa tradisional adalah karya seni yang diciptakan berdasarkan tradisi dan budaya yang telah berkembang turun-temurun dalam masyarakat. Seni ini memiliki nilai filosofis, religius, dan sosial yang mendalam, serta mencerminkan identitas budaya suatu daerah.
+                        </p>
+
+                        <h3 class="text-xl font-semibold text-purple-600 mb-4">🏺 Jenis-Jenis Seni Rupa Tradisional</h3>
+                        
+                        <div class="grid md:grid-cols-2 gap-6 mb-8">
+                            <div class="bg-purple-50 p-6 rounded-lg">
+                                <h4 class="font-semibold text-purple-800 mb-3">1. Seni Keramik</h4>
+                                <p class="text-gray-700 text-sm">Contoh: Gerabah dari Kasongan, keramik Plered</p>
+                            </div>
+                            
+                            <div class="bg-blue-50 p-6 rounded-lg">
+                                <h4 class="font-semibold text-blue-800 mb-3">2. Seni Ukir</h4>
+                                <p class="text-gray-700 text-sm">Contoh: Ukiran Jepara, ukiran Batak, ukiran Bali</p>
+                            </div>
+                            
+                            <div class="bg-green-50 p-6 rounded-lg">
+                                <h4 class="font-semibold text-green-800 mb-3">3. Seni Batik</h4>
+                                <p class="text-gray-700 text-sm">Contoh: Batik Solo, Yogya, Pekalongan, Cirebon</p>
+                            </div>
+                            
+                            <div class="bg-yellow-50 p-6 rounded-lg">
+                                <h4 class="font-semibold text-yellow-800 mb-3">4. Seni Tenun</h4>
+                                <p class="text-gray-700 text-sm">Contoh: Tenun ikat, songket, ulos</p>
+                            </div>
+                        </div>
+
+                        <h3 class="text-xl font-semibold text-purple-600 mb-4">✨ Ciri-Ciri Seni Rupa Tradisional</h3>
+                        <div class="bg-gray-50 p-6 rounded-lg mb-6">
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li>Bersifat turun-temurun dan diwariskan secara lisan</li>
+                                <li>Memiliki makna simbolis dan filosofis</li>
+                                <li>Menggunakan bahan-bahan alami dari lingkungan sekitar</li>
+                                <li>Teknik pembuatan masih tradisional</li>
+                                <li>Memiliki fungsi praktis dalam kehidupan sehari-hari</li>
+                                <li>Mencerminkan kepercayaan dan nilai-nilai masyarakat</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="text-xl font-semibold text-purple-600 mb-4">🌟 Nilai-Nilai dalam Seni Rupa Tradisional</h3>
+                        <div class="grid md:grid-cols-3 gap-4 mb-6">
+                            <div class="text-center p-4 bg-red-50 rounded-lg">
+                                <div class="text-2xl mb-2">🙏</div>
+                                <h4 class="font-semibold text-red-800">Nilai Religius</h4>
+                                <p class="text-sm text-gray-600 mt-2">Mengandung unsur kepercayaan dan spiritualitas</p>
+                            </div>
+                            
+                            <div class="text-center p-4 bg-orange-50 rounded-lg">
+                                <div class="text-2xl mb-2">👥</div>
+                                <h4 class="font-semibold text-orange-800">Nilai Sosial</h4>
+                                <p class="text-sm text-gray-600 mt-2">Mempererat hubungan antar masyarakat</p>
+                            </div>
+                            
+                            <div class="text-center p-4 bg-indigo-50 rounded-lg">
+                                <div class="text-2xl mb-2">💰</div>
+                                <h4 class="font-semibold text-indigo-800">Nilai Ekonomis</h4>
+                                <p class="text-sm text-gray-600 mt-2">Menjadi sumber mata pencaharian</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Latihan Section -->
+        <div id="latihanSection" class="hidden container mx-auto px-4 py-8">
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-xl card-shadow p-8 mb-8">
+                    <div class="flex justify-between items-center mb-6">
+                        <h2 class="text-3xl font-bold text-gray-800">Latihan Soal</h2>
+                        <div class="text-right">
+                            <p class="text-sm text-gray-600">Soal <span id="currentQuestion">1</span> dari 50</p>
+                            <p class="text-lg font-semibold text-purple-600">Skor: <span id="score">0</span></p>
+                        </div>
+                    </div>
+
+                    <div id="questionContainer" class="mb-8">
+                        <!-- Questions will be loaded here -->
+                    </div>
+
+                    <div class="flex justify-between">
+                        <button id="prevBtn" onclick="previousQuestion()" 
+                                class="px-6 py-2 bg-gray-300 text-gray-700 rounded-lg hover:bg-gray-400 transition duration-200 disabled:opacity-50" 
+                                disabled>
+                            ← Sebelumnya
+                        </button>
+                        
+                        <button id="nextBtn" onclick="nextQuestion()" 
+                                class="px-6 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition duration-200">
+                            Selanjutnya →
+                        </button>
+                    </div>
+                </div>
+
+                <div id="resultSection" class="hidden bg-white rounded-xl card-shadow p-8">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🎉</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Latihan Selesai!</h3>
+                        <p class="text-lg text-gray-600 mb-6">Skor Akhir: <span id="finalScore" class="font-bold text-purple-600"></span>/50</p>
+                        <button onclick="restartQuiz()" 
+                                class="px-8 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition duration-200">
+                            Ulangi Latihan
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Questions data
+        const questions = [
+            {
+                question: "Apa yang dimaksud dengan seni rupa tradisional?",
+                options: ["Seni yang dibuat dengan teknologi modern", "Seni yang diciptakan berdasarkan tradisi turun-temurun", "Seni yang hanya dibuat oleh seniman terkenal", "Seni yang tidak memiliki makna"],
+                correct: 1
+            },
+            {
+                question: "Batik merupakan salah satu contoh seni rupa tradisional yang berasal dari...",
+                options: ["Sumatera", "Kalimantan", "Jawa", "Sulawesi"],
+                correct: 2
+            },
+            {
+                question: "Ciri utama seni rupa tradisional adalah...",
+                options: ["Menggunakan teknologi canggih", "Bersifat turun-temurun", "Hanya untuk hiasan", "Tidak memiliki fungsi"],
+                correct: 1
+            },
+            {
+                question: "Keramik Plered merupakan seni tradisional yang berasal dari daerah...",
+                options: ["Jawa Barat", "Jawa Tengah", "Jawa Timur", "Yogyakarta"],
+                correct: 0
+            },
+            {
+                question: "Ukiran Jepara terkenal dengan bahan utama...",
+                options: ["Batu", "Logam", "Kayu", "Tanah liat"],
+                correct: 2
+            },
+            {
+                question: "Songket adalah jenis seni...",
+                options: ["Ukir", "Tenun", "Keramik", "Lukis"],
+                correct: 1
+            },
+            {
+                question: "Nilai yang terkandung dalam seni rupa tradisional meliputi...",
+                options: ["Hanya nilai estetika", "Nilai religius, sosial, dan ekonomis", "Hanya nilai ekonomis", "Tidak ada nilai khusus"],
+                correct: 1
+            },
+            {
+                question: "Gerabah Kasongan berasal dari daerah...",
+                options: ["Jawa Barat", "Yogyakarta", "Jawa Timur", "Bali"],
+                correct: 1
+            },
+            {
+                question: "Teknik pembuatan batik tulis menggunakan alat...",
+                options: ["Kuas", "Canting", "Pensil", "Spidol"],
+                correct: 1
+            },
+            {
+                question: "Ulos adalah kain tradisional yang berasal dari suku...",
+                options: ["Jawa", "Batak", "Minang", "Bugis"],
+                correct: 1
+            },
+            {
+                question: "Fungsi utama seni rupa tradisional dalam masyarakat adalah...",
+                options: ["Hanya sebagai hiasan", "Memenuhi kebutuhan praktis dan spiritual", "Untuk dijual ke turis", "Tidak ada fungsi khusus"],
+                correct: 1
+            },
+            {
+                question: "Motif batik yang terkenal dari Solo adalah...",
+                options: ["Mega mendung", "Parang", "Tujuh rupa", "Kawung"],
+                correct: 1
+            },
+            {
+                question: "Bahan utama pembuatan keramik adalah...",
+                options: ["Kayu", "Logam", "Tanah liat", "Batu"],
+                correct: 2
+            },
+            {
+                question: "Seni ukir Batak biasanya terdapat pada...",
+                options: ["Rumah adat", "Pakaian", "Perhiasan", "Makanan"],
+                correct: 0
+            },
+            {
+                question: "Batik cap dibuat dengan menggunakan...",
+                options: ["Tangan langsung", "Alat cap dari tembaga", "Mesin modern", "Kuas besar"],
+                correct: 1
+            },
+            {
+                question: "Tenun ikat terkenal dari daerah...",
+                options: ["Jawa", "Nusa Tenggara", "Sumatera", "Kalimantan"],
+                correct: 1
+            },
+            {
+                question: "Warna dasar batik tradisional biasanya...",
+                options: ["Merah dan hijau", "Biru dan putih", "Coklat dan putih", "Hitam dan merah"],
+                correct: 2
+            },
+            {
+                question: "Seni rupa tradisional berfungsi sebagai...",
+                options: ["Hiasan saja", "Media komunikasi dan identitas budaya", "Barang antik", "Pajangan museum"],
+                correct: 1
+            },
+            {
+                question: "Proses pembuatan keramik melalui tahap...",
+                options: ["Pembentukan dan pembakaran", "Hanya pembentukan", "Hanya pembakaran", "Tidak ada proses khusus"],
+                correct: 0
+            },
+            {
+                question: "Motif batik Mega Mendung berasal dari...",
+                options: ["Solo", "Yogyakarta", "Cirebon", "Pekalongan"],
+                correct: 2
+            },
+            {
+                question: "Ukiran tradisional Bali biasanya bermotif...",
+                options: ["Geometris", "Flora dan fauna", "Abstrak", "Manusia"],
+                correct: 1
+            },
+            {
+                question: "Bahan pewarna batik tradisional berasal dari...",
+                options: ["Bahan kimia", "Tumbuhan alami", "Cat sintetis", "Plastik"],
+                correct: 1
+            },
+            {
+                question: "Seni tenun tradisional menggunakan alat...",
+                options: ["Mesin modern", "Alat tenun tradisional", "Komputer", "Robot"],
+                correct: 1
+            },
+            {
+                question: "Keunikan seni rupa tradisional Indonesia terletak pada...",
+                options: ["Harganya yang mahal", "Keanekaragaman motif dan makna", "Bahan yang langka", "Proses yang rumit"],
+                correct: 1
+            },
+            {
+                question: "Seni rupa tradisional dilestarikan karena...",
+                options: ["Bernilai ekonomi tinggi", "Merupakan warisan budaya bangsa", "Mudah dibuat", "Disukai turis"],
+                correct: 1
+            },
+            {
+                question: "Motif batik Kawung melambangkan...",
+                options: ["Kekuatan", "Kesucian dan kebijaksanaan", "Kekayaan", "Keberanian"],
+                correct: 1
+            },
+            {
+                question: "Seni ukir kayu Jepara berkembang sejak zaman...",
+                options: ["Kemerdekaan", "Kolonial", "Majapahit", "Reformasi"],
+                correct: 2
+            },
+            {
+                question: "Fungsi sosial seni rupa tradisional adalah...",
+                options: ["Memisahkan masyarakat", "Mempersatukan masyarakat", "Menciptakan konflik", "Tidak ada fungsi sosial"],
+                correct: 1
+            },
+            {
+                question: "Teknik tenun ikat menghasilkan motif...",
+                options: ["Yang sangat rapi", "Yang sedikit blur/kabur", "Yang sangat detail", "Yang polos"],
+                correct: 1
+            },
+            {
+                question: "Seni keramik tradisional Indonesia dipengaruhi oleh budaya...",
+                options: ["Eropa", "Amerika", "Tiongkok", "Afrika"],
+                correct: 2
+            },
+            {
+                question: "Batik tulis memiliki ciri khas...",
+                options: ["Motif yang sama persis", "Garis yang tidak rata", "Warna yang pudar", "Bahan yang kasar"],
+                correct: 1
+            },
+            {
+                question: "Seni rupa tradisional mencerminkan...",
+                options: ["Kemajuan teknologi", "Identitas dan nilai budaya masyarakat", "Kekayaan materi", "Pengaruh asing"],
+                correct: 1
+            },
+            {
+                question: "Alat utama untuk mengukir kayu adalah...",
+                options: ["Gergaji", "Pahat", "Palu", "Obeng"],
+                correct: 1
+            },
+            {
+                question: "Pewarna alami untuk batik dapat diperoleh dari...",
+                options: ["Kulit kayu dan daun", "Plastik", "Logam", "Kaca"],
+                correct: 0
+            },
+            {
+                question: "Seni tenun songket menggunakan benang...",
+                options: ["Katun", "Sutra dan emas", "Nilon", "Wol"],
+                correct: 1
+            },
+            {
+                question: "Motif ukiran tradisional Jawa sering berupa...",
+                options: ["Bentuk geometris", "Sulur-suluran", "Angka", "Huruf"],
+                correct: 1
+            },
+            {
+                question: "Keramik tradisional berfungsi sebagai...",
+                options: ["Hiasan saja", "Peralatan rumah tangga", "Mainan", "Senjata"],
+                correct: 1
+            },
+            {
+                question: "Proses pewarnaan batik disebut...",
+                options: ["Mencanting", "Mencelup", "Mengukir", "Menenun"],
+                correct: 1
+            },
+            {
+                question: "Seni rupa tradisional diajarkan secara...",
+                options: ["Formal di sekolah", "Turun-temurun dalam keluarga", "Melalui internet", "Dengan buku"],
+                correct: 1
+            },
+            {
+                question: "Karakteristik warna batik tradisional adalah...",
+                options: ["Sangat cerah", "Cenderung natural dan lembut", "Neon", "Metalik"],
+                correct: 1
+            },
+            {
+                question: "Seni ukir Asmat terkenal dengan motif...",
+                options: ["Bunga", "Manusia dan binatang", "Geometris", "Abstrak"],
+                correct: 1
+            },
+            {
+                question: "Tenun tradisional biasanya dibuat oleh...",
+                options: ["Laki-laki", "Perempuan", "Anak-anak", "Orang tua saja"],
+                correct: 1
+            },
+            {
+                question: "Nilai filosofis dalam seni rupa tradisional berkaitan dengan...",
+                options: ["Harga jual", "Pandangan hidup masyarakat", "Teknologi", "Mode"],
+                correct: 1
+            },
+            {
+                question: "Seni keramik Kasongan terkenal dengan produk...",
+                options: ["Vas bunga", "Gerabah dan keramik hias", "Piring", "Gelas"],
+                correct: 1
+            },
+            {
+                question: "Motif batik Parang memiliki makna...",
+                options: ["Kesedihan", "Kekuatan dan keteguhan", "Kegembiraan", "Kebingungan"],
+                correct: 1
+            },
+            {
+                question: "Seni rupa tradisional Indonesia menunjukkan...",
+                options: ["Kemiskinan budaya", "Kekayaan dan keberagaman budaya", "Pengaruh asing", "Ketinggalan zaman"],
+                correct: 1
+            },
+            {
+                question: "Upaya pelestarian seni rupa tradisional dapat dilakukan dengan...",
+                options: ["Melupakannya", "Mengajarkan kepada generasi muda", "Menjualnya ke luar negeri", "Menyimpannya di gudang"],
+                correct: 1
+            },
+            {
+                question: "Seni rupa tradisional memiliki nilai edukatif karena...",
+                options: ["Mahal harganya", "Mengajarkan nilai-nilai luhur budaya", "Sulit dipelajari", "Hanya untuk orang kaya"],
+                correct: 1
+            },
+            {
+                question: "Keindahan seni rupa tradisional terletak pada...",
+                options: ["Harganya", "Keselarasan bentuk, warna, dan makna", "Ukurannya", "Bahannya"],
+                correct: 1
+            },
+            {
+                question: "Generasi muda berperan dalam pelestarian seni rupa tradisional dengan cara...",
+                options: ["Mengabaikannya", "Mempelajari dan mengembangkannya", "Menggantinya dengan seni modern", "Menjualnya"],
+                correct: 1
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let userAnswers = [];
+        let studentName = '';
+
+        // Login functionality
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            studentName = document.getElementById('studentName').value.trim();
+            if (studentName) {
+                document.getElementById('loginScreen').classList.add('hidden');
+                document.getElementById('mainContent').classList.remove('hidden');
+                document.getElementById('welcomeName').textContent = studentName;
+            }
+        });
+
+        // Navigation
+        function showSection(section) {
+            document.getElementById('materiSection').classList.add('hidden');
+            document.getElementById('latihanSection').classList.add('hidden');
+            
+            if (section === 'materi') {
+                document.getElementById('materiSection').classList.remove('hidden');
+            } else {
+                document.getElementById('latihanSection').classList.remove('hidden');
+                if (currentQuestionIndex === 0) {
+                    loadQuestion();
+                }
+            }
+            
+            // Update nav buttons
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('border-purple-500', 'text-purple-600');
+                btn.classList.add('border-transparent', 'text-gray-500');
+            });
+            
+            event.target.classList.remove('border-transparent', 'text-gray-500');
+            event.target.classList.add('border-purple-500', 'text-purple-600');
+        }
+
+        // Quiz functionality
+        function loadQuestion() {
+            if (currentQuestionIndex >= questions.length) {
+                showResults();
+                return;
+            }
+
+            const question = questions[currentQuestionIndex];
+            const container = document.getElementById('questionContainer');
+            
+            container.innerHTML = `
+                <div class="question-card bg-gray-50 p-6 rounded-lg mb-6">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-4">
+                        ${currentQuestionIndex + 1}. ${question.question}
+                    </h3>
+                    <div class="space-y-3">
+                        ${question.options.map((option, index) => `
+                            <label class="flex items-center p-3 bg-white rounded-lg border hover:bg-purple-50 cursor-pointer transition duration-200">
+                                <input type="radio" name="answer" value="${index}" class="mr-3 text-purple-600">
+                                <span class="font-medium text-gray-700">${String.fromCharCode(97 + index)}.</span>
+                                <span class="ml-2 text-gray-700">${option}</span>
+                            </label>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+
+            // Update question counter
+            document.getElementById('currentQuestion').textContent = currentQuestionIndex + 1;
+            
+            // Update navigation buttons
+            document.getElementById('prevBtn').disabled = currentQuestionIndex === 0;
+            document.getElementById('nextBtn').textContent = currentQuestionIndex === questions.length - 1 ? 'Selesai' : 'Selanjutnya →';
+        }
+
+        function nextQuestion() {
+            const selectedAnswer = document.querySelector('input[name="answer"]:checked');
+            
+            if (selectedAnswer) {
+                const answerIndex = parseInt(selectedAnswer.value);
+                userAnswers[currentQuestionIndex] = answerIndex;
+                
+                if (answerIndex === questions[currentQuestionIndex].correct) {
+                    score++;
+                    document.getElementById('score').textContent = score;
+                }
+            }
+            
+            currentQuestionIndex++;
+            loadQuestion();
+        }
+
+        function previousQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                loadQuestion();
+                
+                // Restore previous answer if exists
+                if (userAnswers[currentQuestionIndex] !== undefined) {
+                    const radioButtons = document.querySelectorAll('input[name="answer"]');
+                    radioButtons[userAnswers[currentQuestionIndex]].checked = true;
+                }
+            }
+        }
+
+        function showResults() {
+            document.getElementById('questionContainer').innerHTML = '';
+            document.getElementById('resultSection').classList.remove('hidden');
+            document.getElementById('finalScore').textContent = score;
+            document.getElementById('nextBtn').style.display = 'none';
+            document.getElementById('prevBtn').style.display = 'none';
+        }
+
+        function restartQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            userAnswers = [];
+            document.getElementById('score').textContent = '0';
+            document.getElementById('resultSection').classList.add('hidden');
+            document.getElementById('nextBtn').style.display = 'inline-block';
+            document.getElementById('prevBtn').style.display = 'inline-block';
+            loadQuestion();
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'978b11e472ddfd91',t:'MTc1Njc5NTc5Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
